@@ -1,8 +1,15 @@
 package main
 
-import "fmt";
+import "fmt"
 
 func main() {
-	fmt.Println("Benar = ", true);
-	fmt.Println("Salah = ", false)
+	var nilaiAkhir = 90
+	var absensi = 80
+
+	var lulusNilaiAkhir bool = nilaiAkhir > 80
+	var lulusAbsensi bool = absensi > 80
+
+	var lulus bool = lulusNilaiAkhir && lulusAbsensi
+
+	fmt.Println(lulus)
 }
