@@ -8,6 +8,7 @@ func main() {
 	names[0] = "Anggyar"
 	names[1] = "Muhamad"
 	names[2] = "Yahya"
+	// names[3] = "Dwi"
 
 	fmt.Println(names[0])
 	fmt.Println(names[1])
@@ -15,7 +16,7 @@ func main() {
 
 	// names[3] = "Error"
 
-	var values = [...]int{
+	values := [...]int{
 		90,
 		80,
 		95,

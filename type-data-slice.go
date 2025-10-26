@@ -11,9 +11,11 @@ func main() {
 		"Dwi",
 		"Putra",
 		"Saputra",
+		"Ganteng",
 	}
 
-	slice1 := names[4:6]
+	// Referensiin dari array names
+	var slice1 = names[4:6]
 	fmt.Println(slice1)
 
 	slice2 := names[:3]
@@ -25,13 +27,22 @@ func main() {
 	slice4 := names[:]
 	fmt.Println(slice4)
 
-	days := [...]string{"Senin", "Selasa", "Rabu", "Kamis", "Jum'at", "Sabtu", "Minggu"}
+	days := [...]string{
+		"Senin",
+		"Selasa",
+		"Rabu",
+		"Kamis",
+		"Jum'at",
+		"Sabtu",
+		"Minggu",
+	}
+
 	daySlice1 := days[5:]
 	daySlice1[0] = "Sabtu Baru"
 	daySlice1[1] = "Minggu Baru"
 	fmt.Println(days)
 
-	daySlice2 := append(daySlice1, "Libur baru")
+	daySlice2 := append(daySlice1, "Libur baru") // -> daySlice[3] jadi ada = "Libur baru"
 	daySlice2[0] = "Sabtu lama"
 	fmt.Println(daySlice1)
 	fmt.Println(daySlice2)
